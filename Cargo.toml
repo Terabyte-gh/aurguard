@@ -1,0 +1,10 @@
+[package]
+name = "aurguard"
+version = "0.1.0"
+edition = "2024"
+description = "Offline static security auditor for Arch Linux PKGBUILD and .install files"
+
+[profile.release]
+opt-level = 3
+lto = true
+strip = true
